@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\xujie\\Desktop\\proex\\ccc\\visualstudio\\ck\\test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5421DB3E-7746-47F7-A242-25036B1D89B3}|test\\test.vbproj|c:\\users\\xujie\\desktop\\proex\\ccc\\visualstudio\\ck\\test\\test\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5421DB3E-7746-47F7-A242-25036B1D89B3}|test\\test.vbproj|solutionrelative:test\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5421DB3E-7746-47F7-A242-25036B1D89B3}|test\\test.vbproj|c:\\users\\xujie\\desktop\\proex\\ccc\\visualstudio\\ck\\test\\test\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5421DB3E-7746-47F7-A242-25036B1D89B3}|test\\test.vbproj|solutionrelative:test\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\xujie\\Desktop\\proex\\ccc\\visualstudio\\ck\\test\\test\\Form1.vb",
+              "RelativeDocumentMoniker": "test\\Form1.vb",
+              "ToolTip": "C:\\Users\\xujie\\Desktop\\proex\\ccc\\visualstudio\\ck\\test\\test\\Form1.vb",
+              "RelativeToolTip": "test\\Form1.vb",
+              "ViewState": "AgIAAC8BAAAAAAAAAAAcwNkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-18T10:59:08.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\xujie\\Desktop\\proex\\ccc\\visualstudio\\ck\\test\\test\\Form1.vb",
+              "RelativeDocumentMoniker": "test\\Form1.vb",
+              "ToolTip": "C:\\Users\\xujie\\Desktop\\proex\\ccc\\visualstudio\\ck\\test\\test\\Form1.vb [\u8BBE\u8BA1]",
+              "RelativeToolTip": "test\\Form1.vb [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-18T10:57:43.519Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

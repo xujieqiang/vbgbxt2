@@ -1,0 +1,7 @@
+C:\Users\xujie\Desktop\vbgbxt\test.pdb
+C:\Users\xujie\Desktop\vbgbxt\D3DCompiler_47_cor3.dll
+C:\Users\xujie\Desktop\vbgbxt\PenImc_cor3.dll
+C:\Users\xujie\Desktop\vbgbxt\PresentationNative_cor3.dll
+C:\Users\xujie\Desktop\vbgbxt\vcruntime140_cor3.dll
+C:\Users\xujie\Desktop\vbgbxt\wpfgfx_cor3.dll
+C:\Users\xujie\Desktop\vbgbxt\test.exe
